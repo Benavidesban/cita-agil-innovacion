@@ -1,0 +1,31 @@
+# Importa el historial de CitaAgil desde cita-agil.bundle y configura etiquetas,
+# milestones e Issues. Se ejecuta una sola vez; luego puede eliminarse.
+name: Importar CitaAgil
+on:
+  push:
+    paths: ["cita-agil.bundle"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reproducir historial del bundle sobre main
+        run: |
+          git config user.name "Tomás de Camino Beck"
+          git config user.email "tomascenfo@users.noreply.github.com"
+          git fetch ./cita-agil.bundle main:importado
+          git rebase --committer-date-is-author-date --root --onto main importado
+          git rm -q cita-agil.bundle
+          git commit -m "Elimina el paquete temporal de importación"
+          git push origin importado:main
+      - name: Etiquetas, milestones e Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: bash scripts/configurar_github.sh
