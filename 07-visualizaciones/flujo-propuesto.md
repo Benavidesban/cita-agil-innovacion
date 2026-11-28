@@ -22,12 +22,12 @@ flowchart TD
     M -- Sí --> N[Atención]
     M -- No --> O[["Ausencia sin aviso<br/>9,6 % del total"]]
 
-    style D fill:#cfe2ff,stroke:#084298
-    style G fill:#d1e7dd,stroke:#0f5132
-    style K fill:#d1e7dd,stroke:#0f5132
-    style L fill:#fff3cd,stroke:#997404
-    style O fill:#f8d7da,stroke:#842029
-    style H2 fill:#e2e3e5,stroke:#41464b,stroke-dasharray: 5 5
+    style D fill:#cfe2ff,stroke:#084298,color:#1b1b1b
+    style G fill:#d1e7dd,stroke:#0f5132,color:#1b1b1b
+    style K fill:#d1e7dd,stroke:#0f5132,color:#1b1b1b
+    style L fill:#fff3cd,stroke:#997404,color:#1b1b1b
+    style O fill:#f8d7da,stroke:#842029,color:#1b1b1b
+    style H2 fill:#e2e3e5,stroke:#41464b,stroke-dasharray: 5 5,color:#1b1b1b
 ```
 
 ## Comparación con el flujo actual
