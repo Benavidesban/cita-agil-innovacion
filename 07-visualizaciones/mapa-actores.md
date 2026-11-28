@@ -37,8 +37,8 @@ flowchart LR
     EQ -.->|sin contacto| TI
     EQ -.->|sin contacto| CU
 
-    classDef involucrado fill:#d1e7dd,stroke:#0f5132
-    classDef noinv fill:#f8d7da,stroke:#842029
+    classDef involucrado fill:#d1e7dd,stroke:#0f5132,color:#1b1b1b
+    classDef noinv fill:#f8d7da,stroke:#842029,color:#1b1b1b
     class P,AM,RE,MD,AT,DI,CS,LE,EQ involucrado
     class CU,TI,EM,TP noinv
 ```
