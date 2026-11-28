@@ -26,8 +26,8 @@ flowchart LR
     DEP05[DEP-05 Validación TI] --> ESC[Escalamiento a otros EBAIS]
     EXP3 --> ESC
     DEP07[DEP-07 Prioridad clínica] --> ESC
-    style DEP05 fill:#f8d7da,stroke:#b02a37
-    style DEP03 fill:#fff3cd,stroke:#997404
+    style DEP05 fill:#f8d7da,stroke:#b02a37,color:#1b1b1b
+    style DEP03 fill:#fff3cd,stroke:#997404,color:#1b1b1b
 ```
 
 **Lectura:** el escalamiento depende de DEP-05, que no ha iniciado y no está bajo control del equipo. DEP-03 vence en la semana 12, lo que limita la extensión de EXP-003 propuesta en [DEC-009](../06-decisiones/registro-decisiones.md#dec-009).
