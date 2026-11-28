@@ -16,10 +16,10 @@ flowchart TD
     I --> J
     K[("Cuaderno de lista<br/>de espera informal PF-05")] -.->|a veces, si hay tiempo| H
 
-    style E fill:#fff3cd,stroke:#997404
-    style H fill:#f8d7da,stroke:#842029
-    style I fill:#f8d7da,stroke:#842029
-    style K fill:#e2e3e5,stroke:#41464b
+    style E fill:#fff3cd,stroke:#997404,color:#1b1b1b
+    style H fill:#f8d7da,stroke:#842029,color:#1b1b1b
+    style I fill:#f8d7da,stroke:#842029,color:#1b1b1b
+    style K fill:#e2e3e5,stroke:#41464b,color:#1b1b1b
 ```
 
 ## Datos asociados (línea base simulada)
