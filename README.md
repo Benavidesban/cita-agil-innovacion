@@ -2,7 +2,7 @@
 
 > ⚠️ **Proyecto ficticio con fines didácticos** para el curso **SINT-756 Innovación y Gestión de Proyectos** (Universidad CENFOTEC). CitaÁgil **no es una iniciativa oficial de la Caja Costarricense de Seguro Social (CCSS)**. El "Área de Salud Los Robles", sus EBAIS, las personas entrevistadas, los experimentos y todos los datos son **simulados**, aunque se diseñaron para ser realistas y consistentes entre sí.
 
-Este repositorio es la **memoria evolutiva** de un proyecto de innovación. No es una carpeta de entregables ni un gestor de tareas: es una base de conocimiento que personas y agentes de inteligencia artificial pueden leer, cuestionar, evaluar y modificar. Cada afirmación se conecta con una evidencia, cada evidencia con una hipótesis y cada hipótesis con las decisiones que motivó.
+Este repositorio es la **memoria evolutiva** de un proyecto de innovación, para el curso de Innovación del CCECR. No es una carpeta de entregables ni un gestor de tareas: es una base de conocimiento que personas y agentes de inteligencia artificial pueden leer, cuestionar, evaluar y modificar. Cada afirmación se conecta con una evidencia, cada evidencia con una hipótesis y cada hipótesis con las decisiones que motivó.
 
 | 🎯 Ver rápido | |
 |---|---|
