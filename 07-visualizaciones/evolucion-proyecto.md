@@ -84,11 +84,11 @@ flowchart LR
     D6 --> E3
     D9 --> E4
 
-    classDef contra fill:#f8d7da,stroke:#842029
-    classDef parcial fill:#fff3cd,stroke:#997404
-    classDef resp fill:#d1e7dd,stroke:#0f5132
-    classDef nc fill:#e2e3e5,stroke:#41464b
-    classDef pend fill:#ffffff,stroke:#6c757d,stroke-dasharray: 4 4
+    classDef contra fill:#f8d7da,stroke:#842029,color:#1b1b1b
+    classDef parcial fill:#fff3cd,stroke:#997404,color:#1b1b1b
+    classDef resp fill:#d1e7dd,stroke:#0f5132,color:#1b1b1b
+    classDef nc fill:#e2e3e5,stroke:#41464b,color:#1b1b1b
+    classDef pend fill:#ffffff,stroke:#6c757d,stroke-dasharray: 4 4,color:#1b1b1b
     class H02 contra
     class H01 parcial
     class H03 resp
