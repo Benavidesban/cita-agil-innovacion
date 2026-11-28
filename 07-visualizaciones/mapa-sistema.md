@@ -55,9 +55,9 @@ flowchart TD
     DD -.->|+ no verificado| AU
     RA -.->|−| TE
 
-    classDef verificado fill:#d1e7dd,stroke:#0f5132
-    classDef parcial fill:#fff3cd,stroke:#997404
-    classDef hipotesis fill:#f8d7da,stroke:#842029
+    classDef verificado fill:#d1e7dd,stroke:#0f5132,color:#1b1b1b
+    classDef parcial fill:#fff3cd,stroke:#997404,color:#1b1b1b
+    classDef hipotesis fill:#f8d7da,stroke:#842029,color:#1b1b1b
     class TR,HL,OL,DC,AU,CP verificado
     class RC,CF,LB,RA,CR parcial
     class DD,TP,TE hipotesis
