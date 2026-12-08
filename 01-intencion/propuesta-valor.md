@@ -11,4 +11,4 @@ hospitalario gestionó la toma prioritaria de exámenes. Esto permitió que el m
 especialista del centro referido contara con los insumos necesarios para emitir un
 diagnóstico preciso antes de plantear una intervención quirúrgica, abriendo
 opciones terapéuticas alternativas y dejando la cirugía como última instancia. 
-## Prueba Realizada 
+
